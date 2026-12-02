@@ -6,4 +6,9 @@ public class StudentDTO {
     private String email;
     private String department;
     private double marks;
+
+    StudentDTO(){
+
+    }
+
 }
