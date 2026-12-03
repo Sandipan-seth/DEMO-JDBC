@@ -7,7 +7,7 @@ import java.util.Scanner;
 
 public class Main {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws Exception {
 
         Scanner sc = new Scanner(System.in);
         StudentBO studentBO = new StudentBO();
@@ -31,6 +31,9 @@ public class Main {
                 case 1:
                     System.out.println("\n--- Add Student ---");
 
+                    System.out.print("Enter Id: ");
+                    int id = sc.nextInt();
+
                     System.out.print("Enter Name: ");
                     String name = sc.nextLine();
 
@@ -44,7 +47,7 @@ public class Main {
                     double marks = sc.nextDouble();
 
                     StudentDTO student = new StudentDTO(
-                            name, email, department, marks
+                            id, name, email, department, marks
                     );
 
                     studentBO.addStudent(student);
@@ -58,9 +61,9 @@ public class Main {
 
                 case 3:
                     System.out.print("Enter Student ID: ");
-                    int id = sc.nextInt();
+//                    int id = sc.nextInt();
 
-                    studentBO.getStudentById(id);
+//                    studentBO.getStudentById(id);
                     break;
 
                 case 4:
