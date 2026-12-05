@@ -62,13 +62,19 @@ public class Main {
 
                 case 3:
                     System.out.print("Enter Student ID: ");
-//                    int id = sc.nextInt();
+                    int idd = sc.nextInt();
 
-//                    studentBO.getStudentById(id);
+                    StudentDTO studentt = studentBO.getStudentByID(idd);
+                    System.out.print(studentt.getId()+" ");
+                    System.out.print(studentt.getName()+" ");
+                    System.out.print(studentt.getEmail()+" ");
+                    System.out.print(studentt.getDepartment()+" ");
+                    System.out.print(studentt.getMarks()+" ");
+                    System.out.println();
                     break;
 
                 case 4:
-                    System.out.print("Enter Student ID: ");
+                    System.out.print("Enter the ID to update: ");
                     int updateId = sc.nextInt();
                     sc.nextLine();
 
@@ -84,12 +90,12 @@ public class Main {
                     System.out.print("Enter New Marks: ");
                     double newMarks = sc.nextDouble();
 
-//                    StudentDTO updatedStudent = new StudentDTO(
-//                            updateId, newName, newEmail,
-//                            newDepartment, newMarks
-//                    );
+                    StudentDTO updatedStudent = new StudentDTO(
+                            updateId, newName, newEmail,
+                            newDepartment, newMarks
+                    );
 
-//                    studentBO.updateStudent(updatedStudent);
+                    studentBO.updateStudent(updatedStudent);
                     break;
 
                 case 5:

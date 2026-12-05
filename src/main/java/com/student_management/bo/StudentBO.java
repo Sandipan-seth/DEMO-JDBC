@@ -15,10 +15,37 @@ public class StudentBO {
             );
         }
 
+        if(!student.getEmail().contains("@")){
+            throw new IllegalArgumentException(
+                    "Invalid email"
+            );
+        }
+
         studentDAO.addStudent(student);
     }
 
     public void getAllStudents() throws Exception {
         studentDAO.getAllStudents();
+    }
+
+    public StudentDTO getStudentByID(int id) throws Exception{
+        return studentDAO.getStudentByID(id);
+    }
+
+    public void updateStudent(StudentDTO updatedStudent) throws Exception {
+        if (updatedStudent.getMarks() < 0 ||
+                updatedStudent.getMarks() > 100) {
+            throw new IllegalArgumentException(
+                    "Invalid marks"
+            );
+        }
+
+        if(!updatedStudent.getEmail().contains("@")){
+            throw new IllegalArgumentException(
+                    "Invalid email"
+            );
+        }
+
+        studentDAO.updateStudent(updatedStudent);
     }
 }
