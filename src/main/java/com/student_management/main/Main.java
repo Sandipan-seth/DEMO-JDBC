@@ -102,7 +102,7 @@ public class Main {
                     System.out.print("Enter Student ID: ");
                     int deleteId = sc.nextInt();
 
-//                    studentBO.deleteStudent(deleteId);
+                    studentBO.deleteStudent(deleteId);
                     break;
 
                 case 6:

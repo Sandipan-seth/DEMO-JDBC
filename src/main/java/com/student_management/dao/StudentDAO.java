@@ -95,4 +95,16 @@ public class StudentDAO {
         System.out.println("Updated Successfully.....");
 
     }
+
+    public void deleteStudent(int id) throws Exception{
+        String pquery = """
+                 DELETE FROM students
+                 WHERE id = ?;
+                """;
+        PreparedStatement st = DBConnection.getConnection().prepareStatement(pquery);
+        st.setInt(1,id);
+        int rs = st.executeUpdate();
+        System.out.println("Deleted Successfully.....");
+
+    }
 }
