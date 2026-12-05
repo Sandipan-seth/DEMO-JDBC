@@ -27,7 +27,6 @@ public class StudentDAO {
 
     }
 
-
     public void getAllStudents() throws Exception {
         List<StudentDTO> lst = new ArrayList<>();
         String query = """
