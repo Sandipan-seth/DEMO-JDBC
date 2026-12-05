@@ -33,6 +33,7 @@ public class Main {
 
                     System.out.print("Enter Id: ");
                     int id = sc.nextInt();
+                    sc.nextLine();
 
                     System.out.print("Enter Name: ");
                     String name = sc.nextLine();
